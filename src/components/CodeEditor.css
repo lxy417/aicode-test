@@ -1,0 +1,87 @@
+.code-editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.code-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #252526;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-icon {
+  font-size: 16px;
+}
+
+.file-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.file-language {
+  font-size: 11px;
+  color: #858585;
+  background: #3c3c3c;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.apply-button {
+  padding: 8px 16px;
+  background: #4ec9b0;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.apply-button:hover:not(:disabled) {
+  background: #3db8a0;
+}
+
+.apply-button:disabled {
+  background: #3c3c3c;
+  color: #858585;
+  cursor: not-allowed;
+}
+
+.editor-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+.empty-editor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #858585;
+  text-align: center;
+  padding: 40px;
+}
+
+.empty-editor p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.empty-editor .hint {
+  font-size: 13px;
+  color: #6a6a6a;
+}
+
